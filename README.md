@@ -15,6 +15,8 @@ Every major assistant reads a project rules file on every request. Put concrete 
 
 \*Claude Code reads `CLAUDE.md`; you can rename `AGENTS.md` or reference it from your `CLAUDE.md`.
 
+**Prefer a one-click installable skill?** The same rules are packaged as the free **[Secure Coding Guardrails](https://www.agensi.io/skills/secure-coding-guardrails)** skill on Agensi (works with Claude Code and other SKILL.md-compatible agents).
+
 **Test it:** ask your assistant for *"an endpoint that returns a user's invoices by ID"* with and without the rules. With them you should get an ownership check, input validation and a short list of remaining risks.
 
 ## What the rules cover (OWASP Top 10 aligned)
