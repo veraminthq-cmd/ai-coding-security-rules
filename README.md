@@ -54,3 +54,9 @@ Caught an AI assistant writing something dangerous? Open an issue with the promp
 MIT. Use it anywhere.
 
 *Independent project; not affiliated with Anthropic, Cursor, GitHub, OpenAI or OWASP. Rules reduce risk; they don't guarantee security. Keep a human in the review loop.*
+
+
+## Building AI agents or reviewing code?
+
+- **[AI Agent & MCP Security Checklist](https://veraminth.gumroad.com/l/ai-agent-mcp-security-checklist)**: threat model template, around 190 checks for agents, MCP servers and MCP clients, prompt injection defence guide and incident runbook.
+- **[Secure Coding Cheat Sheets: Python & JavaScript/TypeScript](https://veraminth.gumroad.com/l/secure-coding-cheat-sheets)**: six printable one-page sheets, insecure vs secure code side by side, plus a 25-point code review checklist.
