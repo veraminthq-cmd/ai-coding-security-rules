@@ -4,7 +4,7 @@ Works with any agent that reads AGENTS.md (Codex, Gemini CLI, Aider, Windsurf, Z
 
 ## Hard rules
 1. No hardcoded secrets; never print or log them. New config goes in `.env.example` by name only.
-2. No string-built SQL, shell commands, HTML or file paths from user input.
+2. No string-built SQL, shell commands, HTML or file paths from user input. Map user-chosen sort columns to a fixed allow-list.
 3. Validate input with a schema at every boundary.
 4. Server-side authentication + object-level authorisation on every data endpoint.
 5. Maintained libraries for password hashing (argon2id/bcrypt/scrypt) and crypto; CSPRNG for tokens; TLS verification always on.

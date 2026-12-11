@@ -11,7 +11,7 @@ You are working in a codebase where security is a hard requirement. Apply these 
 ## Never
 - Hardcode secrets, API keys, tokens, passwords or private keys. Use environment variables / secret manager; add names to `.env.example`.
 - Log or print secrets or full personal data.
-- Build SQL, shell commands, HTML or file paths by concatenating user input.
+- Build SQL, shell commands, HTML or file paths by concatenating user input (map user-chosen sort columns to a fixed allow-list).
 - Use `eval`, `exec`, `new Function`, `shell=True`, `child_process.exec` with interpolated input.
 - Use `dangerouslySetInnerHTML`, `innerHTML`, `v-html`, `|safe` on untrusted data.
 - Disable TLS verification (`verify=False`, `rejectUnauthorized:false`, `InsecureSkipVerify:true`).
