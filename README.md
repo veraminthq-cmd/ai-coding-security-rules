@@ -20,6 +20,26 @@ Every major assistant reads a project rules file on every request. Put concrete 
 
 **Test it:** ask your assistant for *"an endpoint that returns a user's invoices by ID"* with and without the rules. With them, look for an ownership check, input validation and a short list of remaining risks.
 
+## Free checklists and templates
+
+One-page, copy-and-tick checklists for solo developers shipping with AI coding agents. No sign-up.
+
+| File | Use it when |
+|---|---|
+| [`checklists/unknown-repo-checklist.md`](checklists/unknown-repo-checklist.md) | Before opening an unfamiliar repo in Claude Code or Cursor |
+| [`checklists/dependency-checklist.md`](checklists/dependency-checklist.md) | Before installing a package your AI suggested |
+| [`checklists/secrets-checklist.md`](checklists/secrets-checklist.md) | Keeping API keys out of AI-assisted commits |
+| [`checklists/ai-code-review-checklist.md`](checklists/ai-code-review-checklist.md) | 10-question self-review for AI-written code |
+| [`checklists/agent-pr-review-checklist.md`](checklists/agent-pr-review-checklist.md) | Reviewing an AI agent's pull request on your own |
+| [`checklists/regression-loop-runbook.md`](checklists/regression-loop-runbook.md) | Your AI keeps fixing one bug and breaking another |
+| [`checklists/prelaunch-auth-rls-checklist.md`](checklists/prelaunch-auth-rls-checklist.md) | Auth, permissions and Supabase RLS before launch |
+| [`checklists/data-model-checklist.md`](checklists/data-model-checklist.md) | Data model and migrations before real users arrive |
+| [`checklists/webhook-external-api-checklist.md`](checklists/webhook-external-api-checklist.md) | Webhooks and third-party APIs that can fail or repeat |
+| [`checklists/works-locally-production-checklist.md`](checklists/works-locally-production-checklist.md) | "Works on my machine" to production |
+| [`checklists/backup-restore-checklist.md`](checklists/backup-restore-checklist.md) | Rehearsing a restore before you need one |
+| [`templates/one-page-spec.md`](templates/one-page-spec.md) | Fill in before you prompt your AI coding tool |
+| [`templates/ai-coding-budget-policy.md`](templates/ai-coding-budget-policy.md) | Setting a monthly AI coding spend limit |
+| [`templates/ai-coding-monthly-log.csv`](templates/ai-coding-monthly-log.csv) | Logging spend per tool and task (example rows are fake) |
 ## What the rules cover (OWASP Top 10 aligned)
 
 - No hardcoded secrets; never log them
