@@ -1,0 +1,4 @@
+date,tool,model,task,estimated_cost_usd,outcome(kept/discarded),notes
+2026-01-01,example-tool,example-model-a,rename variables across one module,0.00,kept,FAKE EXAMPLE ROW - replace with your own data
+2026-01-02,example-tool,example-model-b,write unit tests for a parser,0.00,kept,FAKE EXAMPLE ROW - not a real measurement
+2026-01-03,example-tool,example-model-b,attempted refactor of auth flow,0.00,discarded,FAKE EXAMPLE ROW - never record API keys or secrets here
