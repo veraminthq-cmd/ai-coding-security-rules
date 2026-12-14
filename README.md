@@ -4,7 +4,7 @@
 
 AI assistants write code fast, and they repeat the same security mistakes: hardcoded API keys, string-built SQL, endpoints that check *login* but not *ownership* (IDOR), `verify=False` "fixes", and packages that don't even exist (slopsquatting).
 
-Every major assistant reads a project rules file on every request. Put concrete **Never / Always** rules there so the assistant sees them before it writes the first draft.
+Most AI coding assistants can load a project rules file automatically (some need one setting). Put concrete **Never / Always** rules there so the assistant sees them before it writes the first draft.
 
 ## Quick start (30 seconds)
 
@@ -13,6 +13,8 @@ Every major assistant reads a project rules file on every request. Put concrete 
 | Codex, Gemini CLI, Aider, Windsurf, Zed | [`AGENTS.md`](AGENTS.md) | repo root |
 | Cursor | [`cursor-security.mdc`](cursor-security.mdc) | `.cursor/rules/security.mdc` |
 | Claude Code | [`CLAUDE.md`](CLAUDE.md) and [`AGENTS.md`](AGENTS.md) | repo root |
+
+Gemini CLI: set `context.fileName` to `AGENTS.md` in `.gemini/settings.json`. Aider: add `read: AGENTS.md` to `.aider.conf.yml`.
 
 `CLAUDE.md` imports `AGENTS.md`, so copy both. Already have a `CLAUDE.md`? Add the line `@AGENTS.md` to it.
 
