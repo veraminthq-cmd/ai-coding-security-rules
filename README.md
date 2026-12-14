@@ -61,7 +61,7 @@ The **[Cursor Security Rules Pack](https://veraminth.gumroad.com/l/cursor-securi
 
 ## Want the complete setup?
 
-The **[Secure AI Coding Kit](https://veraminth.gumroad.com/l/secure-ai-coding-kit)** adds:
+The **[Secure AI Coding Kit](https://gum.co/u/aaj4vp1o)** adds:
 
 - Full `CLAUDE.md` with rationale for every rule (OWASP Top 10 + OWASP LLM Top 10)
 - GitHub Copilot `copilot-instructions.md`
